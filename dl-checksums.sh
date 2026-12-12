@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 set -e
-DIR=~/Downloads
+DIR=$(mktemp -d)
+trap 'rm -rf "$DIR"' EXIT
 MIRROR=https://github.com/kubernetes-sigs/cluster-api/releases/download
 APP=clusterctl
 
@@ -15,9 +16,9 @@ dl()
     local platform="${os}-${arch}"
     local lfile="$DIR/${APP}-${ver}-${platform}${dotexe}"
     local url="$MIRROR/v${ver}/${APP}-${platform}${dotexe}"
-    if [ ! -e "$lfile" ]
-    then
-        curl -fsSL --proto '=https' --tlsv1.2 -o "$lfile" "$url"
+    if ! curl -fsSL --proto '=https' --tlsv1.2 -o "$lfile" "$url"; then
+        echo "failed to download $url" >&2
+        exit 1
     fi
     local sum
     sum=$(sha256sum "$lfile" | awk '{print $1}')
@@ -41,6 +42,6 @@ dl_ver ()
     dl "$ver" windows amd64 .exe
 }
 
-for v in "${@:-1.14.4}"; do
+for v in "${@:-1.15.0}"; do
     dl_ver "$v"
 done

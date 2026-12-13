@@ -1,6 +1,6 @@
 ---
 # defaults file for cluster_api
-cluster_api_ver: 1.14.4
+cluster_api_ver: 1.15.0
 cluster_api_mirror: https://github.com/kubernetes-sigs/cluster-api/releases/download
 cluster_api_arch_map:
   aarch64: arm64
@@ -1231,3 +1231,29 @@ cluster_api_checksums:
     linux-ppc64le: sha256:0d3ed0751cc7b4d243f7b2e780670f1caee19a81d5093fd8fdb3e165d706ce0d
     # https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.4/clusterctl-windows-amd64.exe
     windows-amd64: sha256:4ce6e6492d2dacf91f4264ae315d9b07ec0df2c726e0065a8ba8574eb0e7c340
+  '1.14.5':
+    # https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.5/clusterctl-darwin-amd64
+    darwin-amd64: sha256:1c584751b3a0aeeb1e7ed8e2e304f84ce64aac22ddf588f142884dd92e974653
+    # https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.5/clusterctl-darwin-arm64
+    darwin-arm64: sha256:b3553ccf55dfcde64647595006b123ec1053397dc2c3a7d113b5fbb5c3d97422
+    # https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.5/clusterctl-linux-amd64
+    linux-amd64: sha256:90f0993f7586fe49cb5e4b27cc6da3e4d7cfe7f8bc244eabf3900bbf73d9a621
+    # https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.5/clusterctl-linux-arm64
+    linux-arm64: sha256:a5cec18771d950b5bf1fe91e26503d5e2cb2326b027c75b955b6b176630d3179
+    # https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.5/clusterctl-linux-ppc64le
+    linux-ppc64le: sha256:34cffbd9a50c2d7ace78be0c74e7736c7527558f500b156d4eec3f11d34a7557
+    # https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.14.5/clusterctl-windows-amd64.exe
+    windows-amd64: sha256:cc9459b884292412687d484192208a1868456f84ec955b9f4cd000e84e971e7f
+  '1.15.0':
+    # https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterctl-darwin-amd64
+    darwin-amd64: sha256:d3afdee0c06d376a5fea4ead7b7f1e47e5100c50c84b1a17fe1bcf8a73c19c60
+    # https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterctl-darwin-arm64
+    darwin-arm64: sha256:ffa9143642d544e407f4a5207efc454fdc86e672b658328a45195812cfc7010f
+    # https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterctl-linux-amd64
+    linux-amd64: sha256:7294fd8af691a586a7b66c300afc8938ff27918ed5e53d95c97e778589b5617c
+    # https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterctl-linux-arm64
+    linux-arm64: sha256:dddcdef7cd9cb77583b096bdd379cba5e9b9475be47b67e5b137a8ec4b1bd5e7
+    # https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterctl-linux-ppc64le
+    linux-ppc64le: sha256:d012d5f9b3bfb21945432522a1419f7adb779e0bc731e005386c74becb87af69
+    # https://github.com/kubernetes-sigs/cluster-api/releases/download/v1.15.0/clusterctl-windows-amd64.exe
+    windows-amd64: sha256:6bb45e083baf35a839f548a99eb8a5a1e8fe7c8c598322488e4dfcb95ab98acc
